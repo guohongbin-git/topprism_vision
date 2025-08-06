@@ -1,0 +1,17 @@
+# Ignored directories and files for topprism_vision project
+
+# Large image directories
+翻拍/
+非翻拍/
+
+# Large model file
+image_forensics/tampered_image_classifier.pth
+
+# Node.js modules
+frontend-react/node_modules/
+
+# Python virtual environment
+top_venv/
+
+# macOS specific files
+.DS_Store
